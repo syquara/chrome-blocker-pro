@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="center">
+<div id="setup">
+<h2>Configuração inicial</h2>
+<label for="pwd">Senha para desbloqueio</label>
+<input id="pwd" type="password" placeholder="Crie uma senha">
+<label for="time">Informe o tempo (em minutos) para bloqueio automático</label>
+<input id="time" type="number" placeholder="Tempo bloqueio automatico (minutos)">
+<button id="save">Salvar</button>
+<p id="err"></p>
+</div>
+
+<div id="lock" style="display:none">
+<h2 id="msg"></h2>
+</div>
+</div>
+<script type="module" src="blocked.js"></script>
+
+
+
+</body>
+</html>

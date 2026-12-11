@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="center">
+<div id="auth">
+<label for="pwd">Senha para desbloqueio</label>
+<input id="pwd" type="password" placeholder="Senha">
+<button id="login">Entrar</button>
+<p id="msg"></p>
+</div>
+
+<div id="panel" style="display:none">
+<h3>Sites bloqueados</h3>
+<table id="sitesTable" style="width:100%; margin-bottom:10px;">
+  <thead>
+    <tr>
+      <th style="text-align:left;">Site</th>
+      <th style="text-align:right;">Ação</th>
+    </tr>
+  </thead>
+  <tbody id="listTable"></tbody>
+</table>
+<label for="site">Adicione sites para serem bloqueados</label>
+<input id="site" placeholder="Adicionar site">
+<button id="add">Adicionar</button>
+
+<h3>Configurações</h3>
+<label for="time">Informe o tempo (em minutos) para bloqueio automático</label>
+<input id="time" placeholder="Tempo bloqueio automatico (minutos)">
+<label for="delay">Informe o tempo (em segundos) para delay no desbloqueio</label>
+<input id="delay" placeholder="Delay (segundos)">
+
+<h3>Alterar senha</h3>
+<label for="newPwd">Nova senha</label>
+<input id="newPwd" type="password" placeholder="Digite a nova senha">
+
+<label for="confirmPwd">Confirmar senha</label>
+<input id="confirmPwd" type="password" placeholder="Confirme a nova senha">
+
+<button id="changePwdBtn">Salvar nova senha</button>
+<p id="pwdMsg"></p>
+
+
+<h3>Mensagem da tela de bloqueio</h3>
+<label for="blockMessageInput">Defina o texto exibido na tela quando um site for bloqueado</label>
+<input id="blockMessageInput" type="text" placeholder="Ex: Acesso bloqueado por produtividade">
+
+</div>
+</div>
+<script type="module" src="options.js"></script>
+
+</body>
+</html>

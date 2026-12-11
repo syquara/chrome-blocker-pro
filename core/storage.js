@@ -1,0 +1,1 @@
+export const sync=chrome.storage.sync; export const local=chrome.storage.local;
